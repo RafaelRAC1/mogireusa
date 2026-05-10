@@ -1,2 +1,2 @@
-# auteasy
+# Mogi Reusa
 Just an university project...
