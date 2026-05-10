@@ -1,0 +1,84 @@
+{
+    "Comunidade": [
+        {
+            "Presencial": [
+                {
+                    "titulo": "Bazar Beneficente Pro Mais Vida",
+                    "imagem": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAF8ass-zWaqhFn8ZC6vsbC4XNzNIgSH78AVBKIU0oU8AXqqHkjUuHYImg60uw9lbPOhbkreu-uOelalTGsHeJjWqrmGehpsAPwtKOmVYxLdSmjceUQhnCTe_n_iv7gRjXvRqB7C=s1360-w1360-h1020-rw",
+                    "descricao": "Bazar em prol do Instituto Pró+ Vida. Tem roupas, móveis, sapatos e muito mais.",
+                    "contato": {
+                        "telefone": "(11) 4799-7855",
+                        "site": "https://www.facebook.com/BazarProMaisVida/"
+                    },
+                    "plataformas": {
+                        "whatsapp": "",
+                        "facebook": "https://www.facebook.com/BazarProMaisVida/",
+                        "email": "bazarpromaisvida@gmail.com"
+                    },
+                    "funcionamento": "Seg a Qui 09:00 - 17:00; Sexta 09:00 - 16:15; 08:00 - 12:00",
+                    "endereco": "R. Sen. Dantas, 602 - Centro, Mogi das Cruzes - SP, 08710-690",
+                    "tipo": "Organização de Serviço Social",
+                    "maps": "https://maps.app.goo.gl/FiJ8MC7HEe4jTz4C7"
+                },
+                {
+                    "titulo": "Associação Beneficente Onde Moras Abomoras",
+                    "imagem": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAH5mCRKn7Ehk7fHidvsAc1WPTpl5BcLnmEZ9Fetl6mhsdfVI_EBFcboEyo_G1Ixk4wEqGmSc4qs_F7xEmaxMWwMTbuXYBcwxl39ApssDEaHigV5sToegK_D2RLVjDxpqDCK8GCytw=s1360-w1360-h1020-rw",
+                    "descricao": "A Associação Beneficente Onde Moras - ABOMORAS, há 26 anos tem executado atendimento para pessoas em situação de rua, com o objetivo de conhecer os usuários e ajudá-los a descobrir suas condições de cidadãos, prestando serviços que atendam suas necessidades básica.",
+                    "contato": {
+                        "telefone": "(11) 4796-7904",
+                        "site": "https://contatoabomoras.wixsite.com/abomoras"
+                    },
+                    "plataformas": {
+                        "whatsapp": "",
+                        "facebook": "https://www.facebook.com/abomoras/",
+                        "email": "abomoras.adm@gmail.com"
+                    },
+                    "funcionamento": "Seg a Sex 08:00 - 18:00; Sab 8:00 - 16:00.",
+                    "endereco": "Av. João XXIII, 400 - Jardim Sao Pedro, Mogi das Cruzes - SP, 08780-830",
+                    "tipo": "Associação",
+                    "maps": "https://maps.app.goo.gl/Kh4EZ5o5tyrAXmaM6"
+                }
+            ]
+        },
+        {
+            "Presencial": [
+                {
+                    "titulo": "Lar Batista de Crianças",
+                    "imagem": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAG-lWTtXdOpfvIoA2eNl0vhDQGQt_VgrW1BtQU-Fzvyml1KkBG9jUJa6SKqDCmIDFHmnM1amHMOrkeRsXYm5la7uXF3wsJ1OM_Rc_i4Bil450GosDw6O-PtxPrd2uvfwPHA7XBAQQ=s1360-w1360-h1020-rw",
+                    "descricao": "O Lar Batista de Crianças é uma obra que vive pela fé, com doações de igrejas, pessoas físicas, jurídicas, organizações não governamentais e através de convênios com o governo Federal, Estadual e diversas Prefeituras.",
+                    "contato": {
+                        "telefone": "(11) 3208-3074",
+                        "site": "https://larbatista.com.br/"
+                    },
+                    "plataformas": {
+                        "whatsapp": "",
+                        "facebook": "https://www.instagram.com/larbatistamogi",
+                        "email": "atendimento@larbatista.com.br"
+                    },
+                    "funcionamento": "Seg a Sex 08:00 - 17:00.",
+                    "endereco": "R. Schwartzmann, 1000 - Vila Bras Cubas, Mogi das Cruzes - SP, 08740-010",
+                    "tipo": "Fundação",
+                    "maps": "https://maps.app.goo.gl/S2hcQB3es6cfPTEeA"
+                },
+                {
+                    "titulo": "APAE de Mogi das Cruzes",
+                    "imagem": "https://www.omunicipio.jor.br/wordpress/wp-content/uploads/2018/08/Acao-Voluntaria-APAE-2018-13.jpg",
+                    "descricao": "A APAE de Mogi das Cruzes é uma organização que oferece serviços de assistência social, educação e saúde para pessoas com deficiência, promovendo inclusão e desenvolvimento. Com diversas atividades e projetos, a APAE busca proporcionar uma vida digna e plena para seus atendidos.",
+                    "contato": {
+                        "telefone": "(11) 4728-4999",
+                        "site": "apaemc.org.br"
+                    },
+                    "plataformas": {
+                        "whatsapp": "",
+                        "facebook": "https://www.facebook.com/apae.mogidascruzes",
+                        "email": "apae@apaemc.org.br"
+                    },
+                    "funcionamento": "Segunda a sexta, das 07:00 às 18:00.",
+                    "endereco": "Rua Carmem Mouras Santos, 134, CEP: 08717-830 – Mogi das Cruzes – SP",
+                    "tipo": "ONG",
+                    "maps": "https://www.google.com/maps/place/Associação+de+Pais+e+Amigos+dos+Excepcionais+de+Mogi+das+Cruzes/@-23.5291522,-46.195238,15z/data=!4m2!3m1!1s0x0:0xd52a0d0fc163cf30?sa=X&ved=1t:2428&hl=pt-BR&ictx=111"
+                }
+            ]
+        }
+    ]
+}

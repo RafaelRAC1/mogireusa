@@ -1,0 +1,69 @@
+{
+    "abas": [
+        {
+            "recursos":
+                [
+                    {
+                        "jogos":
+                            [
+                                {
+                                    "titulo": "",
+                                    "descricao": "",
+                                    "imagem": "",
+                                    "link": ""
+                                }
+                            ]
+                    },
+                    {
+                        "videos":
+                            [
+                                {
+                                    "titulo": "5 DICAS de CONSERTO DE ROUPAS INCRÍVEIS",
+                                    "autor": "Days Costura",
+                                    "duracao": "10:17",
+                                    "link": "https://www.youtube.com/watch?v=41wkRPGdECg",
+                                    "ano": "2021"
+                                }
+
+                            ]
+                    },
+                    {
+                        "artigos":
+                            [
+                                {
+                                    "titulo": "Brechós dão novo sentido ao consumo da moda",
+                                    "autor": "JORNAL DA USP",
+                                    "paginas": "1",
+                                    "link": "https://jornal.usp.br/campus-ribeirao-preto/brechos-dao-novo-sentido-ao-consumo-da-moda/",
+                                    "ano": "2025"
+                                },
+                                {
+                                    "titulo": "Motivos para comprar em brechó",
+                                    "autor": "Boomi",
+                                    "paginas": "1",
+                                    "link": "https://boomi.com.br/motivos-para-comprar-em-brecho/?srsltid=AfmBOooYglwLUeToeLT1nUovMz2WBKc8wT4HLnN9Y8g87BQhR1geJ5sw",
+                                    "ano": "2024"
+                                }
+                            ]
+                    }
+                ]
+        },
+        {
+            "suporte":
+                [
+                    {
+                        "pergunta": "O que é Moda Consciente?",
+                        "resposta": "A moda consciente é uma abordagem de consumo que prioriza a ética, a transparência e o respeito ao meio ambiente em todas as etapas da cadeia têxtil. Diferente do modelo de consumo acelerado, ela propõe que o consumidor reflita sobre a real necessidade de cada compra, priorizando a qualidade e a durabilidade das peças em vez da quantidade. Ser consciente na moda significa entender o impacto ambiental da produção de roupas e buscar alternativas que respeitem tanto os recursos naturais quanto os direitos dos trabalhadores envolvidos no processo."
+                    },
+                    {
+                        "pergunta": "Como brechós ajudam a sustentabilidade e a economia local?",
+                        "resposta": "Os brechós funcionam como o coração da economia circular, permitindo que produtos já existentes continuem em circulação e ganhem novas histórias. Do ponto de vista ambiental, o consumo em brechós reduz drasticamente a demanda por novas matérias-primas, economizando água e energia que seriam gastas em novos processos industriais. No contexto de Mogi das Cruzes, esses estabelecimentos fortalecem o comércio de proximidade, gerando renda para empreendedores da região e mantendo o capital circulando dentro da própria comunidade, o que ajuda a desenvolver o ecossistema econômico local de forma orgânica."
+                    },
+                    {
+                        "pergunta": "Quais são os impactos de suas doações?",
+                        "resposta": "O impacto de uma doação vai muito além da simples limpeza do armário, transformando um item sem uso em um recurso valioso para outra pessoa. Socialmente, as doações abastecem instituições e projetos que oferecem suporte direto a famílias em situação de vulnerabilidade na nossa cidade. Ambientalmente, o ato de doar evita que tecidos acabem sobrecarregando aterros sanitários e estimula a cultura do reuso. Quando você destina uma peça corretamente para um ponto de coleta em Mogi, você está ativamente combatendo o desperdício e fortalecendo uma rede de solidariedade que beneficia toda a estrutura social da região."
+                    }
+                ]
+        }
+    ]
+}

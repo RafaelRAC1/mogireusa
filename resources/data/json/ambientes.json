@@ -1,0 +1,135 @@
+{
+    "tipo": [
+        {
+            "Brechó": [
+                {
+                    "titulo": "Noa Brechó",
+                    "tags": [
+                        "4.7 ⭐⭐⭐⭐ ",
+                        "Preço Acessível",
+                        "Atencioso"
+                    ],
+                    "imagem": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAEEHcGnNiOOcctng3a9t-oQ0--irLEdJunqYiMa-rivhgRgWfddAoaPpK5MMyy42HdbsVcfCmo4PVYE68MH9GVCMERoICW5FBsDkcDsnxmaO3DepGlVpHmh4cbulqRTkh6p0JU1=s1360-w1360-h1020-rw",
+                    "descricao": "Brechó com preços acessíveis e atendimento inclusivo.",
+                    "contato": {
+                        "telefone": "(11) 98982-4228",
+                        "site": "https://www.instagram.com/noanoabrecho/"
+                    },
+                    "funcionamento": "Seg a Sex 09:00 - 19:00; Sábado 09:00 - 17:00",
+                    "endereco": "Rua Otto Unger, 291 - Centro, Mogi das Cruzes - SP, 08780-090",
+                    "maps": "https://maps.app.goo.gl/Kk2M78TcmWwefB1z7"
+                }
+            ]
+        },
+        {
+            "Brechó Infantil": [
+                {
+                    "titulo": "Brechó Coletivo Sem Røtulos",
+                    "tags": [
+                        "4.9 ⭐⭐⭐⭐⭐",
+                        "Custo x Benefício",
+                        "Estiloso"
+                    ],
+                    "imagem": "https://lh3.googleusercontent.com/grass-cs/ANxoTn0_yL49fP09BuqkrwCPBnhCn_bdeGIJ2HIA9Jd29_n5euhjy4lk6ZD9hAd5TZ7df4IzvnvO2CVcZZts8d0MP7OSQUUOcOn9BXmpNhhxTAQdLb4oHG5mh55q5rxmZjk7MgFn35yZhg=s1360-w1360-h1020-rw",
+                    "descricao": "Brechó caracterizado por roupas diversificadas por preços acessíveis.",
+                    "contato": {
+                        "telefone": "(11) 94498-9465",
+                        "site": "http://instagram.com/coletivosemrotulos"
+                    },
+                    "funcionamento": "Seg a Sex 10:00 - 17:30; Sábado 10:00 - 15:00.",
+                    "endereco": "R. Barão de Jaceguai, 740 - Centro, Mogi das Cruzes - SP, 08710-160",
+                    "maps": "https://maps.app.goo.gl/TGvEbYmJd5SRb6L89"
+                },
+                {
+                    "titulo": "Estrela Guia Brechó Infantil",
+                    "tags": [
+                        "4.4 ⭐⭐⭐⭐",
+                        "Infantil",
+                        "Versátil"
+                    ],
+                    "imagem": "https://lh3.googleusercontent.com/grass-cs/ANxoTn3teKPqB8T-lu0oIObEv4uRPZSCwoWS-fj_zOE2aqLHDjiP6SRleFMYv3eLSSL5-c-pwDla5YXHoGFjDWKkCCo8Yj0zeuxauO-gTt92K1ewQVP99MSvEE5gq-hyERIZF27jx_o=s1360-w1360-h1020-rw",
+                    "descricao": "Brechó com diversas vestimentas infantis.",
+                    "contato": {
+                        "telefone": "(11) 94709-0303",
+                        "site": "https://instagram.com/estrelaguiabrechoinfantil"
+                    },
+                    "funcionamento": "Seg a Sex 09:00 - 18:00; Sáb 09:00 - 16:00.",
+                    "endereco": "R. Dr. Ricardo Vilela, 281 - Centro, Mogi das Cruzes - SP, 08780-060",
+                    "maps": "https://maps.app.goo.gl/v66jc1xfqLApx3Xy6"
+                },
+                {
+                    "titulo": "Dasduas Breecho",
+                    "tags": [
+                        "5.0 ⭐⭐⭐⭐⭐",
+                        "Preço Atrativo",
+                        "Atensioso"
+                    ],
+                    "imagem": "https://lh3.googleusercontent.com/grass-cs/ANxoTn21AO4iCegycGs9ax4qJoEErQKwanjDYgoomUW4qawokJaY2dNLyrR1MHYmRlZnP9dWgY8StJNXYC4MvNx7NzD6hb_xg-Com6jdrO7OTVGII2sPfI2G-waUrLLRaAQqBTbP7w1ADojgk0R9=s1360-w1360-h1020-rw",
+                    "descricao": "Brechó com alta diversidade de roupas, e atendimento atencioso.",
+                    "contato": {
+                        "telefone": "(11) 94176-7423",
+                        "site": "https://www.facebook.com/dasduasbrecho/"
+                    },
+                    "funcionamento": "Seg a Sáb 09:00 - 18:30.",
+                    "endereco": "R. Pedro Paulo de Carlo, 486 - Vila Sao Sebastiao, Mogi das Cruzes - SP, 08738-000",
+                    "maps": "https://maps.app.goo.gl/Yc8fSmt26DEcoFrK6"
+                }
+            ]
+        },
+        {
+            "Brechó": [
+                {
+                    "titulo": "Brechó Luxo Só",
+                    "tags": [
+                        "4.4 ⭐⭐⭐⭐",
+                        "Diverso",
+                        "Organizado"
+                    ],
+                    "imagem": "https://lh3.googleusercontent.com/grass-cs/ANxoTn0dphDqZKlFzx7j21SVmvEdEoGa_exxXrVXpSzpUBwKgMvg-1yn8KOBjorPS9oI3-nBCtsJ4GGgVAgQ3LF3z6kYiwPT08LV8ESlKesvIIqb5PBanGZnFT9hWi9WEs-ZGBRSkF1v=s1360-w1360-h1020-rw",
+                    "descricao": "Brechó organizado com peças acessíveis e de qualidade.",
+                    "contato": {
+                        "telefone": "(11) 94294-0586",
+                        "site": "https://www.instagram.com/brecholuxoso/"
+                    },
+                    "funcionamento": "Seg a Sex 10:00 - 18:00; Sáb 10:00 - 14:00",
+                    "endereco": "R. Lara, 50 - Centro, Mogi das Cruzes - SP, 08717-160",
+                    "maps": "https://maps.app.goo.gl/UYR2YSAopgdNQCZbA"
+                },
+                {
+                    "titulo": "Brechó da Fátima Camargo",
+                    "tags": [
+                        "5.0 ⭐⭐⭐⭐⭐",
+                        "Boa qualidade",
+                        "Receptivo"
+                    ],
+                    "imagem": "https://lh3.googleusercontent.com/grass-cs/ANxoTn38z98f-2qhnl2JMAi64Il8xHIiRwBb1BluTHsAkfrxn1OLAxuNGaQnZ19tnYxFdBNhhs8r2BAkHep9fN6TxH3VYbHnXnmeyRu5afFI9pad82y0A3SkADmwYY7UpO8rxaT-qKK2=s1360-w1360-h1020-rw",
+                    "descricao": "Brechó receptivo com peças diversas.",
+                    "contato": {
+                        "telefone": "(11) 99979-1095",
+                        "site": "https://www.instagram.com/brechodafatimacamargooficial_/"
+                    },
+                    "funcionamento": "Seg a Sáb 09:00 - 18:30.",
+                    "endereco": "R. Prof. Benedito Leôncio Arouche de Tolêdo - Parque Santana, Mogi das Cruzes - SP, 08717-190",
+                    "maps": "R. Prof. Benedito Leôncio Arouche de Tolêdo - Parque Santana, Mogi das Cruzes - SP, 08717-190"
+                },
+                {
+                    "titulo": "Peça Rara",
+                    "tags": [
+                        "4.7 ⭐⭐⭐⭐⭐",
+                        "Acessível",
+                        "Variedade"
+                    ],
+                    "imagem": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAGYkWqWo0Omu-TGbyyp9r8QF4ZTPTP22xIj6_YiBRwUV759Y1Qni6D9JqkahKc3HCkyuedzdDR6kj1SDguZoNlY5LTr7Wn6dNARmkfXth0DYyRN5pFYMVCvY_hzD2tsGp9Nv-RQ=s1360-w1360-h1020-rw",
+                    "descricao": "Brechó com peças de diferentes níveis, de custo-benefício àquelas mais exclusivas.",
+                    "contato": {
+                        "telefone": "(11) 99979-1095",
+                        "site": "https://www.instagram.com/pecarara.mogidascruzes/"
+                    },
+                    "funcionamento": "Seg a Sáb 10:00 - 19:00.",
+                    "endereco": "Av. Cap. Manoel Rudge, 1120 - Parque Monte Libano, Mogi das Cruzes - SP, 08780-290",
+                    "maps": "https://maps.app.goo.gl/xC5TkpAJrdKAVqbMA"
+                }
+            ]
+        }
+    ]
+}
